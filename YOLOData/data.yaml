@@ -1,0 +1,6 @@
+names:
+- with_mask
+- without_mask
+- mask_weared_incorrect
+train: D:\University_of_Exeter\Computer Vision\Coursework\Coursework1\yolo\YOLOData\images\train
+val: D:\University_of_Exeter\Computer Vision\Coursework\Coursework1\yolo\YOLOData\images\val
